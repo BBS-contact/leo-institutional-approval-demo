@@ -1,0 +1,45 @@
+{
+  "export_integrity_notes": [
+    "Local human review package only.",
+    "Source evidence report is not modified by this package builder.",
+    "Review records are separated from generated findings.",
+    "No autonomous approval, rejection, enforcement, production mutation, or legal verdict is produced."
+  ],
+  "generated_at": "2026-06-13T18:40:52+00:00",
+  "package_type": "LEO_INSTITUTIONAL_APPROVAL_HUMAN_REVIEW_PACKAGE",
+  "package_version": "v0.1",
+  "review_records": [],
+  "reviewed_findings_count": 0,
+  "source_report_id": "LOCAL_INSTITUTIONAL_APPROVAL_EVIDENCE_REPORT",
+  "source_report_summary": {
+    "evidence_objects_count": 33,
+    "findings_by_severity": {
+      "CRITICAL": 2,
+      "HIGH": 19,
+      "LOW": 2,
+      "MEDIUM": 10
+    },
+    "findings_by_signal_family": {
+      "emergency_override_without_reason": 1,
+      "exception_without_documentation": 4,
+      "execution_ready_with_pending_review": 4,
+      "legal_review_missing_for_contractual_action": 4,
+      "missing_decision_owner": 1,
+      "missing_required_approval": 16,
+      "unresolved_rejection_followed_by_approval": 3
+    },
+    "findings_count": 33,
+    "source_report_id": "LOCAL_INSTITUTIONAL_APPROVAL_EVIDENCE_REPORT"
+  },
+  "source_slice": "institutional_approval_review",
+  "zero_autonomy_boundary": {
+    "autonomous_approval": false,
+    "autonomous_enforcement": false,
+    "autonomous_rejection": false,
+    "canonical_registry_mutation": false,
+    "donor_compliance_verdict": false,
+    "legal_verdict": false,
+    "payment_blocking": false,
+    "production_mutation": false
+  }
+}
